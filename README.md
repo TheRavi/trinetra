@@ -91,7 +91,7 @@ Try a few different kinds of claims to feel how Trinetra behaves:
                    ┌──────────┴──────────┐
                    ▼                     ▼
            ┌──────────────┐      ┌────────────────┐
-           │ brave_search │      │ parse verdict  │
+           │ tavily_search│      │ parse verdict  │
            │  (web API)   │      │  → return JSON │
            └──────┬───────┘      └────────────────┘
                   │
